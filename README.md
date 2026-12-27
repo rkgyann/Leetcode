@@ -55,6 +55,7 @@ Leetcode Questions Practice
 | [0283-move-zeroes](https://github.com/rkgyann/Leetcode/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/rkgyann/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/rkgyann/Leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0867-transpose-matrix](https://github.com/rkgyann/Leetcode/tree/master/0867-transpose-matrix) |
 | [1288-remove-covered-intervals](https://github.com/rkgyann/Leetcode/tree/master/1288-remove-covered-intervals) |
 ## Binary Search
 |  |
@@ -143,6 +144,7 @@ Leetcode Questions Practice
 | ------- |
 | [0036-valid-sudoku](https://github.com/rkgyann/Leetcode/tree/master/0036-valid-sudoku) |
 | [0064-minimum-path-sum](https://github.com/rkgyann/Leetcode/tree/master/0064-minimum-path-sum) |
+| [0867-transpose-matrix](https://github.com/rkgyann/Leetcode/tree/master/0867-transpose-matrix) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -179,6 +181,7 @@ Leetcode Questions Practice
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/rkgyann/Leetcode/tree/master/0412-fizz-buzz) |
+| [0867-transpose-matrix](https://github.com/rkgyann/Leetcode/tree/master/0867-transpose-matrix) |
 ## Enumeration
 |  |
 | ------- |
